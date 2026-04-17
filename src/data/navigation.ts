@@ -6,5 +6,6 @@ export interface NavItem {
 export const navigation: NavItem[] = [
   { text: 'about', url: '/about' },
   { text: 'work', url: '/portfolio' },
+  { text: 'talks', url: '/talks' },
   { text: 'contact', url: '/contact' },
 ];

@@ -1,0 +1,71 @@
+---
+import Default from '../layouts/Default.astro';
+
+const talks = [
+  {
+    id: '147hrjj2onM',
+    title: '"My mother will not use it"',
+    event: 'Devcon SEA',
+    location: 'Bangkok, Thailand',
+    date: 'November 2024',
+  },
+  {
+    id: 'TtAi_-fyK8g',
+    title: 'Is Design the Final Frontier to Mass Adoption?',
+    event: 'Duct Tape',
+    location: 'ETH Prague',
+    date: '2024',
+  },
+  {
+    id: '6VN_QcjlyzE',
+    title: 'Web2 to Web3: Pitfalls and Opportunities',
+    event: 'designFAO',
+    date: '2023',
+  },
+  {
+    id: 'pP52nGnPibI',
+    title: 'Is Design a Job of the Future?',
+    event: 'designFAO — Design is for Everyone',
+    date: '2023',
+  },
+  {
+    id: '-plGKAm2GUw',
+    title: 'From Product Design to Product Design',
+    event: 'Pixels Camp',
+    date: '2019',
+  },
+];
+---
+
+<Default title="Talks" section="talks" description="Selected talks by Nuno Loureiro on product design, UX, and the Ethereum ecosystem.">
+  <div class="talks-page">
+    <h2>Talks</h2>
+    <div class="talks-intro">
+      <p>I've been very lucky to learn from incredibly talented people throughout my career. Events, conferences, and the design community in general played a big role in that — they were places where I found inspiration, made friends, and got exposed to ideas that shaped the way I think and work.</p>
+      <p>Speaking is my way of trying to give something back. I don't do it often, but when the topic feels right and the audience is people who care about design as much as I do, I try to say yes.</p>
+    </div>
+    <div class="talks-list">
+      {talks.map((talk) => (
+        <article class="talk">
+          <div class="video-wrapper">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${talk.id}`}
+              title={talk.title}
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            />
+          </div>
+          <div class="talk-info">
+            <h3>{talk.title}</h3>
+            <p class="talk-meta">
+              <span>{talk.event}</span>
+              <span>{talk.date}</span>
+              {talk.location && <span>{talk.location}</span>}
+            </p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</Default>

@@ -141,6 +141,65 @@ MEO Cloud — a Dropbox-like cloud storage competitor for the Portuguese market,
 
 ---
 
+## Talks
+
+I've been very lucky to learn from incredibly talented people throughout my career. Events, conferences, and the design community in general played a big role in that — they were places where I found inspiration, made friends, and got exposed to ideas that shaped the way I think and work. Speaking is my way of trying to give something back. I don't do it often, but when the topic feels right and the audience is people who care about design as much as I do, I try to say yes.
+
+### "My mother will not use it" — Devcon SEA, November 2024
+
+- **Event:** Devcon SEA, Bangkok, Thailand
+- **Date:** November 2024
+- **Video:** https://www.youtube.com/watch?v=147hrjj2onM
+- **Hosted by:** Ethereum Foundation
+
+A talk at Devcon SEA about UX challenges in the Ethereum ecosystem and making products accessible to everyday users.
+
+---
+
+### Is Design the Final Frontier to Mass Adoption? — Duct Tape / ETH Prague, 2024
+
+- **Event:** Duct Tape at ETH Prague
+- **Date:** 2024
+- **Video:** https://www.youtube.com/watch?v=TtAi_-fyK8g
+- **Hosted by:** Duct Tape
+
+Discussing whether better design is the key barrier to mainstream adoption of decentralized technologies.
+
+---
+
+### Web2 to Web3: Pitfalls and Opportunities — designFAO, 2023
+
+- **Event:** designFAO
+- **Date:** 2023
+- **Video:** https://www.youtube.com/watch?v=6VN_QcjlyzE
+- **Hosted by:** designFAO
+
+Exploring the design challenges and opportunities when transitioning from web2 to web3 products.
+
+---
+
+### Is Design a Job of the Future? — designFAO / Design is for Everyone, 2023
+
+- **Event:** designFAO — Design is for Everyone
+- **Date:** 2023
+- **Video:** https://www.youtube.com/watch?v=pP52nGnPibI
+- **Hosted by:** designFAO
+
+Panel discussion on the future of design as a profession and the role designers play in shaping technology.
+
+---
+
+### From Product Design to Product Design — Pixels Camp, 2019
+
+- **Event:** Pixels Camp
+- **Date:** 2019
+- **Video:** https://www.youtube.com/watch?v=-plGKAm2GUw
+- **Hosted by:** Pixels Camp
+
+A journey through the evolution of product design practice and how the discipline has changed over the years.
+
+---
+
 ## Contact
 
 - **Email:** mail@nloureiro.com

@@ -38,6 +38,14 @@
       "inputModes": ["text"],
       "outputModes": ["text"],
       "examples": ["Who is Nuno Loureiro?", "What is Nuno's background?"]
+    },
+    {
+      "id": "talks",
+      "name": "Watch Talks",
+      "description": "Selected public talks on product design, UX, and the Ethereum ecosystem",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": ["Has Nuno given any talks?", "Where can I watch Nuno speak?"]
     }
   ]
 }

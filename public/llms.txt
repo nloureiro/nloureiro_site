@@ -20,6 +20,15 @@ For professional inquiries, speaking engagements, or collaboration: mail@nlourei
 - [Portugal Participatory Budget](https://nloureiro.com/portfolio/opp): Civic participation platform accessible to all Portuguese citizens (2018)
 - [MEO Cloud](https://nloureiro.com/portfolio/meocloud): Cloud storage product design for all screens (2014–2016)
 
+## Talks
+
+- [Talks overview](https://nloureiro.com/talks): Selected public talks on product design, UX, and the Ethereum ecosystem
+- ["My mother will not use it" — Devcon SEA, November 2024](https://www.youtube.com/watch?v=147hrjj2onM): UX challenges in the Ethereum ecosystem and making products accessible to everyday users
+- [Is Design the Final Frontier to Mass Adoption? — Duct Tape / ETH Prague, 2024](https://www.youtube.com/watch?v=TtAi_-fyK8g): Whether better design is the key barrier to mainstream adoption of decentralized technologies
+- [Web2 to Web3: Pitfalls and Opportunities — designFAO, 2023](https://www.youtube.com/watch?v=6VN_QcjlyzE): Design challenges and opportunities when transitioning from web2 to web3 products
+- [Is Design a Job of the Future? — designFAO / Design is for Everyone, 2023](https://www.youtube.com/watch?v=pP52nGnPibI): Panel discussion on the future of design as a profession
+- [From Product Design to Product Design — Pixels Camp, 2019](https://www.youtube.com/watch?v=-plGKAm2GUw): A journey through the evolution of product design practice
+
 ## Contact & Profiles
 
 - [Contact](https://nloureiro.com/contact): Email and social links

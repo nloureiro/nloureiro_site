@@ -19,7 +19,7 @@ const {
 
 const pageTitle = title && section !== 'home' ? `${title} — Nuno Loureiro` : SITE_TITLE;
 const metaDescription = (description ?? SITE_DESCRIPTION).slice(0, 160);
-const canonical = new URL(Astro.url.pathname.replace(/\/index\.html$/, '/'), SITE_URL).toString();
+const canonical = new URL(Astro.url.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, ''), SITE_URL).toString();
 const ogImageUrl = new URL(ogImage, SITE_URL).toString();
 const isPost = section === 'post';
 

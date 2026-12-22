@@ -1,7 +1,7 @@
 ---
 import { navigation } from '../data/navigation';
 
-const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const currentPath = Astro.url.pathname.replace(/\/(index\.html)?$/, '') || '/';
 ---
 
 <ul>
